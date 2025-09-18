@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-PrmsApplication<prms>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.prms.prms.PrmsApplication",
+            "projectName": "prms",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

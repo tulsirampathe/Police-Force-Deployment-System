@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Police Department</title>
+  <link rel="stylesheet" href="css/officer.css" />
+  <link rel="stylesheet" href="css/station.css" />
+  <link rel="stylesheet" href="css/free.css" />
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="navdiv">
+      <div class="logo">
+        <a href="#">Police Department</a>
+      </div>
+      <ul>
+        <li><a href="#home" id="home-nav">Officers</a></li>
+        <li><a href="#station" id="station-nav">Stations</a></li>
+        <li><a href="#free" id="freeOfficer-nav">Free Officers</a></li>
+        <button class="log-out"><a href="#">Log Out</a></button>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Home page -->
+  <div id="homeDiv">
+    <div class="title">
+      <h1>Police Officer Details</h1>
+    </div>
+    <div class="add-officer">
+      <button class="add-button" onclick="open_officer()">
+        Add New Officer
+      </button>
+    </div>
+
+    <div class="outer-wrapper" id="home-table">
+      <div class="table-wrapper">
+        <table class="content-table">
+          <thead>
+            <tr>
+              <th>Officer_ID</th>
+              <th>Name</th>
+              <th>Email ID</th>
+              <th>Phone no</th>
+              <th>Skill</th>
+              <th>Station</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="home_table"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- add Officer -->
+    <div class="officerForm-popup" id="officer-form">
+      <form class="add_form" id="save_officer">
+        <p class="title-add_form">Enter Officer Details</p>
+        <label>
+          <input class="input" name="officer_name" id="A_Name" type="text" placeholder="" required="" />
+          <span>Name</span>
+        </label>
+        <label>
+          <input class="input" name="officer_email" id="A_Email" type="email" placeholder="" required="" />
+          <span>Email</span>
+        </label>
+
+        <label>
+          <input class="input" name="officer_phoneNo" id="A_Phone" type="text" placeholder="" required="" />
+          <span>Phone No</span>
+        </label>
+        <label>
+          <input class="input" name="officer_skill" id="A_Skill" type="text" placeholder="" required="" />
+          <span>Skill</span>
+        </label>
+        <button class="submit" type="submit">Submit</button>
+        <button class="submit" type="close" onclick="close_officer()">
+          Close
+        </button>
+      </form>
+    </div>
+
+    <!-- Edit Officer -->
+    <div class="editForm-popup" id="edit-form">
+      <form class="edit_form" id="edit_Officer">
+        <p class="title-edit_form">Edit Officer Details</p>
+        <label>
+          <input class="input" id="Name" type="text" placeholder="" required="" />
+          <span>Name</span>
+        </label>
+        <label>
+          <input class="input" id="Email" type="email" placeholder="" required="" />
+          <span>Email</span>
+        </label>
+
+        <label>
+          <input class="input" id="Phone" type="text" placeholder="" required="" />
+          <span>Phone No</span>
+        </label>
+        <label>
+          <input class="input" id="Skill" type="text" placeholder="" required="" />
+          <span>Skill</span>
+        </label>
+        <button class="submit" type="submit">Submit</button>
+        <button class="submit" type="close" onclick="close_edit()">
+          Close
+        </button>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- Station -->
+  <div id="stationDiv">
+    <div class="title">
+      <h1>Stations</h1>
+    </div>
+
+    <div class="add-officer">
+      <button class="add-button" onclick="open_station()">
+        Add New Station
+      </button>
+    </div>
+
+    <!-- add Officer -->
+    <div class="stationForm-popup" id="station-form">
+      <form class="add_form" id="save_station">
+        <p class="title-add_form">Enter Officer Details</p>
+        <label>
+          <input class="input" name="station_name" type="text" placeholder="" required="" />
+          <span>Station Name</span>
+        </label>
+        <label>
+          <input class="input" name="station_place" type="text" placeholder="" required="" />
+          <span>Place</span>
+        </label>
+
+        <label>
+          <input class="input" name="station_head" type="text" placeholder="" required="" />
+          <span>Station Head</span>
+        </label>
+        <label>
+          <input class="input" name="officer_req" type="text" placeholder="" required="" />
+          <span>Required Officer</span>
+        </label>
+        <button class="submit" type="submit">Submit</button>
+        <button class="submit" type="button" onclick="close_station()">
+          Close
+        </button>
+      </form>
+    </div>
+
+    <!-- All station Detatis -->
+    <div class="outer-wrapper">
+      <div class="table-wrapper">
+        <div class="station-table" id="stationID"></div>
+      </div>
+    </div>
+
+    <!-- Edit Station Details -->
+    <div class="editStation-popup" id="edit-stationForm">
+      <form class="edit_form" id="edit_station">
+        <p class="title-edit_form">Edit Stataion Details</p>
+        <label>
+          <input class="input" id="station_name" type="text" placeholder="" required="" />
+          <span>Station Name</span>
+        </label>
+        <label>
+          <input class="input" id="place" type="text" placeholder="" required="" />
+          <span>Place</span>
+        </label>
+
+        <label>
+          <input class="input" id="head" type="text" placeholder="" required="" />
+          <span>Station Head</span>
+        </label>
+        <label>
+          <input class="input" id="officer_req" type="text" placeholder="" required="" />
+          <span>Required Officer</span>
+        </label>
+        <label>
+          <input class="input" id="password" type="text" placeholder="" required="" />
+          <span>Password</span>
+        </label>
+        <button class="submit" type="submit">Update</button>
+        <button class="submit" onclick="close_editStation()">
+          Close
+        </button>
+      </form>
+    </div>
+
+  </div>
+
+
+
+
+  <!-- Free Officer -->
+  <div id="freeOfficerDiv">
+
+    <div class="title">
+      <h1>Free Officer</h1>
+      <h2 id="s_name"></h2>
+    </div>
+
+    <!-- All station Detatis -->
+    <div class="outer-wrapper">
+      <div class="table-wrapper">
+        <div class="station-table" id="station_id"></div>
+      </div>
+    </div>
+
+  </div>
+
+
+  <script src="js/officer.js"></script>
+  <script src="js/station.js"></script>
+  <script src="js/free.js"></script>
+
+</body>
+
+</html>

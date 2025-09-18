@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'poppins', sans-serif;
+        }
+
+        html,
+        body {
+            display: grid;
+            height: 100%;
+            place-items: center;
+            background: #f2f2f2;
+        }
+
+        .login {
+            width: 400px;
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0px 15px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .login .heading {
+            color: #fff;
+            font-size: 35px;
+            font-weight: 600;
+            text-align: center;
+            line-height: 100px;
+            border-radius: 15px 15px 0px 0px;
+            background: linear-gradient(-135deg, #c850c0, #4158d0);
+        }
+
+        .login form {
+            padding: 10px 30px 50px 30px;
+        }
+
+        .login form .field {
+            position: relative;
+            height: 50px;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        .login form .field input {
+            height: 100%;
+            width: 100%;
+            font-size: 17px;
+            padding-left: 20px;
+            border-radius: 25px;
+            border: 1px solid lightgray;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        .login form .field input:focus,
+        .login form .field input:valid {
+            border-color: #4158d0;
+        }
+
+        .login form .field label {
+            position: absolute;
+            top: 50%;
+            color: #999;
+            left: 20px;
+            font-size: 17px;
+            transform: translateY(-50%);
+            pointer-events: none;
+            transition: all 0.3s ease;
+        }
+
+        .login form .field input:focus~label,
+        .login form .field input:valid~label {
+            top: 0%;
+            color: #4158d0;
+            font-size: 15px;
+            background: #fff;
+            transform: translateY(-50%);
+        }
+
+        .login form .link,
+        .login form .sign-link {
+            color: #4158d0;
+            margin: 8px 0 0 10px;
+        }
+
+        .login form .field input[type="submit"] {
+            color: #fff;
+            background: linear-gradient(-135deg, #c850c0, #4158d0);
+            font-size: 18px;
+            font-weight: 500;
+            border: none;
+            padding-left: 0px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .login form .field input[type="submit"]:active {
+            transform: scale(0.95);
+        }
+
+        .login form .sign-link {
+            color: #4158d0;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .login form .link a,
+        .login form .sign-link a {
+            text-decoration: none;
+        }
+
+        .login form .link a:hover,
+        .login form .sign-link a:hover {
+            text-decoration: underline;
+        }
+
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="login">
+        <div class="heading">Station Login</div>
+
+        <form id="check">
+            <div class="field">
+                <input type="text" id="id" required>
+                <label>Station ID</label>
+            </div>
+
+            <div class="field">
+                <input type="text" id="name" required>
+                <label>Station Name</label>
+            </div>
+
+            <div class="field">
+                <input type="password" id="password" required>
+                <label>Password</label>
+            </div>
+
+            <div class="field">
+                <input type="submit" value="Login">
+            </div>
+
+        </form>
+
+    </div>
+
+    <script>
+        const valid = document.querySelector("#check");
+
+        valid.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            var id = document.getElementById('id').value;
+            var name = document.getElementById('name').value;
+            var password = document.getElementById('password').value;
+
+            try {
+                const response = await fetch(
+                    `http://localhost:8080/station/getStation/${id}`,
+                );
+
+                if (!response.ok) {
+                    alert("Station ID Not Found");
+                    throw new Error("Failed to get station.");
+                }
+
+                const data = await response.json();
+
+                console.log("station : ", data);
+                console.log("station Name : ", data.station_name);
+                console.log("station Name : ", data.officer_req);
+                console.log("station password : ", data.password);
+
+                if (name.toLowerCase() === data.station_name.toLowerCase() && password === data.password) {
+                    localStorage.setItem('stationName', data.station_name);
+                    localStorage.setItem('officerReq', data.officer_req);
+
+                    window.location.href = 'StationPage/station.html';
+                }
+                else {
+                    alert("Wrong Station Name or Password");
+                }
+
+            } catch (error) {
+                console.error("Error to get station: ", error);
+            }
+
+        });
+
+    </script>
+</body>
+
+</html>

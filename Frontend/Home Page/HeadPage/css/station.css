@@ -1,0 +1,207 @@
+/* Station */
+#stationDiv {
+    display: none;
+    margin: 20px;
+  }
+  
+  .title {
+    margin: 20px;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: -1px;
+    position: relative;
+    text-align: center;
+    padding-left: 30px;
+  }
+  
+  .station-table {
+    width: 90%;
+  }
+  
+  .station-table details {
+    margin: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 0.5px solid rgb(182, 169, 169);
+  }
+  
+  .station-table summary {
+    cursor: pointer;
+    padding: 10px;
+    background-color: rgb(242, 242, 242);
+    display: flex;
+    justify-content: space-between;
+    border-radius: 4px;
+    font-weight: bold;
+  }
+  
+  .station-table .summary-div {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    
+  }
+  
+  .station-table summary:hover {
+    background-color: rgb(51, 184, 74);
+    color: #fff;
+    font-weight: bold;
+  }
+  
+  #assign-officer {
+    background-color: #28a745;
+    margin-left: 40%;
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    width: 300px;
+    font-weight: bold;
+    font-size: 25px;
+    text-align: center;
+    transition-duration: 0.4s;
+  }
+  
+  #assign-officer:hover {
+    background-color: blue;
+    color: white;
+  }
+  
+  /* Home_table */
+  #home-table {
+    z-index: 2;
+  }
+  
+
+  
+  /* Add new Officer  */
+  .add_form,
+  .edit_form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    padding: 20px;
+    border-radius: 20px;
+    position: relative;
+    background-color: #1a1a1a;
+    color: #fff;
+    border: 1px solid #333;
+  }
+  
+  .officerForm-popup,
+  .editForm-popup,
+  .stationForm-popup,
+  .editStation-popup {
+    display: none;
+    position: fixed;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 2px solid black;
+    border-radius: 20px;
+    z-index: 5;
+  }
+
+  .style-applied {
+    background-color: white !important;
+}
+
+  
+  .title-add_form,
+  .title-edit_form {
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: -1px;
+    position: relative;
+    display: flex;
+    text-align: center;
+    padding-left: 30px;
+    color: #00bfff;
+  }
+  
+  .message,
+  .signin {
+    font-size: 14.5px;
+    color: rgba(255, 255, 255, 0.7);
+  }
+  
+  .signin {
+    text-align: center;
+  }
+  
+  .signin a:hover {
+    text-decoration: underline royalblue;
+  }
+  
+  .signin a {
+    color: #00bfff;
+  }
+  
+  .flex {
+    display: flex;
+    width: 100%;
+    gap: 6px;
+  }
+  
+  .add_form label,
+  .edit_form label {
+    position: relative;
+  }
+  
+  .add_form label .input,
+  .edit_form label .input {
+    background-color: #333;
+    color: #fff;
+    width: 100%;
+    padding: 20px 5px 5px 10px;
+    outline: 0;
+    border: 1px solid rgba(105, 105, 105, 0.397);
+    border-radius: 10px;
+  }
+  
+  .add_form label .input + span,
+  .edit_form label .input + span {
+    color: rgba(255, 255, 255, 0.5);
+    position: absolute;
+    left: 10px;
+    top: 0px;
+    font-size: 0.9em;
+    cursor: text;
+    transition: 0.3s ease;
+  }
+  
+  .add_form label .input:placeholder-shown + span,
+  .edit_form label .input:placeholder-shown + span {
+    top: 12.5px;
+    font-size: 0.9em;
+  }
+  
+  .add_form label .input:focus + span,
+  .add_form label .input:valid + span,
+  .edit_form label .input:focus + span,
+  .edit_form label .input:valid + span {
+    color: #00bfff;
+    top: 0px;
+    font-size: 0.7em;
+    font-weight: 600;
+  }
+  
+  .input {
+    font-size: medium;
+  }
+  
+  .submit {
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 16px;
+    transform: 0.3s ease;
+    background-color: #00bfff;
+  }
+  
+  .submit:hover {
+    background-color: #00bfff96;
+  }
+  

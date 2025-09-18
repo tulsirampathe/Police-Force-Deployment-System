@@ -1,0 +1,211 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: montserrat;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+  }
+  
+  .navbar {
+    background: #249af4;
+    padding-right: 15px;
+    padding-left: 15px;
+    position: sticky;
+    top: 0px;
+    margin-bottom: 10px;
+    z-index: 2;
+  }
+  
+  .navdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .logo a {
+    font-size: 35px;
+    font-weight: 600;
+    color: white;
+    margin-left: 40px;
+  }
+  
+  li {
+    list-style: none;
+    display: inline-block;
+  }
+  
+  .log-out {
+    background-color: rgb(28, 237, 70);
+    margin-left: 10px;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    width: 90px;
+    transition-duration: 0.4s;
+  }
+  
+  .log-out:hover {
+    background-color: red;
+  }
+  
+  .log-out a {
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+  }
+  
+  li a {
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    margin-right: 25px;
+    border-radius: 10px;
+    padding: 10px;
+    width: 90px;
+    transition-duration: 0.4s;
+  }
+  
+  li a:hover {
+    background-color: blue;
+    color: white;
+  }
+  
+  /* Home page */
+  #homeDiv {
+    z-index: 1;
+  }
+  
+  .add-officer {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .add-button {
+    padding: 10px 10px;
+    border-radius: 50px;
+    width: 300px;
+    color: black;
+    cursor: pointer;
+    border: none;
+    background-color: rgb(108, 108, 255);
+    margin-right: 10px;
+    font-size: 25px;
+    transition-duration: 0.4s;
+  }
+  
+  .add-button:hover {
+    background-color: blue;
+    color: #fff;
+    font-weight: bold;
+  }
+  
+  .outer-wrapper {
+    box-shadow: 0px 0px 3px black;
+    margin: 20px;
+  }
+  
+  .table-wrapper {
+    max-height: 500px;
+    overflow-y: scroll;
+    display: flex;
+    justify-content: center;
+    border: 1px solid black;
+  }
+  
+  .content-table {
+    border-collapse: collapse;
+    font-size: 0.9em;
+    width: 100%;
+    border-radius: 5px 5px 0 0;
+  }
+  
+  .content-table th,
+  .content-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+  }
+  
+  .content-table thead {
+    background-color: #009879;
+    color: #ffffff;
+    border: 1px solid black;
+    font-weight: bold;
+    position: sticky;
+    top: -1px;
+    z-index: 1;
+  }
+  
+  .content-table th,
+  .content-table td {
+    padding: 12px 15px;
+  }
+  
+  .content-table tbody tr:hover {
+    color: #009879;
+  }
+  
+  /* Style for the action buttons */
+  .action-button {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+    width: 90px;
+    transition-duration: 0.4s;
+    color: black;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+  
+  /* Style for the Edit button */
+  .action-button:nth-of-type(1) {
+    background-color: rgb(108, 108, 255);
+  }
+  
+  .action-button:nth-of-type(1):hover {
+    background-color: rgb(0, 0, 253);
+    color: white;
+    font-weight: bold;
+  }
+  
+  /* Style for the Delete button */
+  .action-button:nth-of-type(2) {
+    background-color: rgb(255, 107, 107);
+  }
+  
+  .action-button:nth-of-type(2):hover {
+    background-color: rgb(255, 0, 0);
+    color: white;
+    font-weight: bold;
+  }
+  
+  .summary-button {
+    font-size: 1.5em;
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    margin-left: 45%;
+    border-radius: 10px;
+    padding: 10px;
+    width: 200px;
+    transition-duration: 0.4s;
+    color: black;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+  
+  /* Style for the Edit button */
+  .summary-button:nth-of-type(1) {
+    background-color: rgb(108, 108, 255);
+  }
+  
+  .summary-button:nth-of-type(1):hover {
+    background-color: rgb(0, 0, 253);
+    color: white;
+    font-weight: bold;
+  }
+  
+  
+  
+  

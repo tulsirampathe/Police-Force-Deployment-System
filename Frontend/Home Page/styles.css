@@ -1,0 +1,178 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: montserrat;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+  }
+  
+
+  /* navbar css */
+  .navbar {
+    background: #249af4;
+    padding-right: 15px;
+    padding-left: 15px;
+    position: sticky;
+    top: 0px;
+    z-index: 2;
+  }
+  
+  .navdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 10vh;
+  }
+  
+  .logo {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .logo img{
+    width: 100px;
+    height: 10vh;
+  }
+
+  .title{
+    margin-top: 25px;
+    font-weight: bold;
+    color: #fff;
+  }
+  
+  li {
+    list-style: none;
+    display: inline-block;
+  }
+  
+  .log-out {
+    background-color: rgb(28, 237, 70);
+    margin-left: 10px;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    width: 90px;
+    transition-duration: 0.4s;
+  }
+  
+  .log-out:hover {
+    background-color: red;
+  }
+  
+  .log-out a {
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+  }
+  
+  li a {
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    margin-right: 25px;
+    border-radius: 10px;
+    padding: 10px;
+    width: 90px;
+    transition-duration: 0.4s;
+  }
+  
+  li a:hover {
+    background-color: blue;
+    color: white;
+  }
+
+.All-Container {
+  width: 100%;
+  height: auto;
+  background-color: white;
+  text-align: center;
+  justify-content: center;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgb(16, 22, 53);
+}
+
+
+.main img {
+  width: 100%;
+  height: 700px;
+  /* margin-top: 100px; */
+}
+
+.main {
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.5);
+}
+
+.cont {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  margin: 10px;
+  border-radius: 5px;
+  flex: 1;
+  max-width: 400px;
+  transition: transform 0.3s ease;
+}
+
+.cont:hover {
+  transform: translateY(-20px);
+}
+
+.cont1 {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 40px;
+}
+
+
+
+.cont p {
+  text-align: center;
+  gap: 40px;
+}
+
+.cont img {
+  width: 350px;
+  height: 350px;
+  gap: 40px;
+  justify-content: space-around;
+}
+
+/* CSS for footer */
+footer {
+  background-color: #807575;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer-flex {
+  margin-top: 40px;
+}
+
+.footer-section {
+  margin-bottom: 20px;
+}
+
+.footer-section h3 {
+  margin-top: 0;
+}
+
+.footer-section p {
+  margin: 5px 0;
+}
+
+.footer-section li {
+  list-style: none;
+}
+
+.social-icons a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.footer-flex {
+  display: flex;
+  justify-content: space-around;
+}

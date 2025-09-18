@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Police Station</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="navdiv">
+      <div class="logo">
+        <a href="#">Police Department</a>
+      </div>
+      <ul>
+        <li><a href="#" id="officer-nav">Officers</a></li>
+        <li><a href="#" id="timetable-nav">Time Table</a></li>
+        <li><a href="#" id="freeOfficer-nav">Free Officers</a></li>
+        <button class="log-out"><a href="#">Log Out</a></button>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- All Officer in Station -->
+  <div id="officerDiv">
+
+    <div class="title">
+      <h1>Station Officer</h1>
+    </div>
+
+    <div class="outer-wrapper" id="home-table">
+      <div class="table-wrapper">
+        <table class="content-table">
+          <thead>
+            <tr>
+              <th>Officer_ID</th>
+              <th>Name</th>
+              <th>Email ID</th>
+              <th>Phone no</th>
+              <th>Skill</th>
+            </tr>
+          </thead>
+          <tbody id="free_table"></tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Time table of Polic station -->
+  <div id="timeTableDiv">
+
+    <div class="title">
+      <h1>Police Station Time Table</h1>
+    </div>
+
+    <div class="outer-wrapper" id="home-table">
+      <div class="table-wrapper" id="timetableContainer">
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Free Officer table of Polic station -->
+  <div id="freeOfficerDiv">
+    <div class="title">
+      <h1>Free Officers In Police Station</h1>
+    </div>
+
+    <div class="outer-wrapper" id="home-table">
+      <div class="table-wrapper" id="freeContainer">
+      </div>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>

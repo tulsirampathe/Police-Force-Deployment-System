@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wow Navigation Bar</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="navdiv">
+            <div class="logo">
+                <div>
+                    <img src="img/mp-police-logo.png" alt="logo">
+                </div>
+                <div class="title">
+                    <h2>Police Department</h2>
+                </div>
+            </div>
+            <ul>
+                <li><a href="#Home">Home</a></li>
+                <li><a href="loginhead.html">Head</a></li>
+                <li><a href="loginstation.html">Station</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="All-Container">
+        <div class="main">
+            <img src="image1.jpg" alt="Image 1" id="mainImage">
+        </div>
+        <div class="main-body">
+            <div class="cont1">
+                <div class="cont">
+                    <img src="https://assets-global.website-files.com/64c7f3af35f68fc418121c32/659db5950773be6d0f25af52_about-opd.jpg"
+                        alt="">
+                    <h2>About POD</h2>
+                    <p>The mission of OPD is to improve the quality of life within our community. OPD also aims to
+                        enhance
+                        community life by fair law enforcement and partnerships.</p>
+                </div>
+                <div class="cont">
+                    <img src="https://assets-global.website-files.com/64c7f3af35f68fc418121c32/659db915b40bb8bad9f45bf4_roster.jpg"
+                        alt="">
+                    <h2>Department Roster</h2>
+                    <p>OPD currently employs full-time sworn officers and civilian staff members. The department also
+                        oversees
+                        an Auxiliary Police unit Police Explorer post.</p>
+
+                </div>
+                <div class="cont">
+                    <img src="https://assets-global.website-files.com/64c7f3af35f68fc418121c32/659dba28b312e30cb16ae810_ticketing-p-500.jpg"
+                        alt="">
+                    <h2>Ticketing Information</h2>
+                    <p>Pay parking tickets by mail or in-person, and traffic tickets at Municipal Court or online. Note
+                        specific
+                        payment methods and required documents.</p>
+                </div>
+            </div>
+            <div class="cont1">
+                <div class="cont">
+                    <img src="https://assets-global.website-files.com/64c7f3af35f68fc418121c32/659dbac8549a8eb9dbe5f15a_fingerprinting-p-500.jpg"
+                        alt="">
+                    <h2>Fingerprinting</h2>
+                    <p> OPD offers 24/7 WebCheck electronic fingerprinting for civilian background checks. Call ahead
+                        for availability at (440) 774-1061.</p>
+                </div>
+                <div class="cont">
+                    <img src="https://assets-global.website-files.com/64c7f3af35f68fc418121c32/659dbbc34c76b6b9f296ca8d_complaint-p-500.jpg"
+                        alt="">
+                    <h2>Complaints/Commendation</h2>
+                    <p>Submit feedback on OPD services or personnel using our online form. A physical form can be picked
+                        up at the police dispatch window.</p>
+
+                </div>
+                <div class="cont">
+                    <img src="https://assets-global.website-files.com/64c7f3af35f68fc418121c32/659dbc24cefed3744e294bcb_explorer-p-500.jpg"
+                        alt="">
+                    <h2>Police Explorers Program</h2>
+                    <p>Join OPD Explorer Post #2478: Hands-on law enforcement training and real-world experience for
+                        young adults aged 14-20 interested in a police career.</p>
+                </div>
+            </div>
+
+        </div>
+        <footer class="footer-flex">
+            <div class="footer-section">
+                <h3>Address</h3>
+                <p>Secter-1, Sukla Colony, Bhopal <br><br>
+                    Madhya Pradesh, India</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: police123@example.com</p>
+                <p>Phone: +1234-5678-6290</p><br><br>
+                <p>Email: police@example.com</p>
+                <p>Phone: +9334-5678-2290</p>
+            </div>
+
+            <!-- <div class="footer-section">
+                <h3>Developer</h3>
+                <p>Arvind Chauhan</p><br>
+                <p>Tulsiram Pathe</p><br>
+                <p>Gaurav Kumar</p>
+            </div> -->
+
+
+            <div class="footer-section">
+                <h3>Social</h3>
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook"></i>
+                    <a href="#"><img src="facebook-logo.png" alt="Facebook"></a><br><br>
+                    <a href="#"><img src="twitter-logo.png" alt="Twitter"></a><br><br>
+                    <a href="#"><img src="instagram-logo.png" alt="Instagram"></a><br><br>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        const imageUrls = [
+            'img/police1.jpg',
+            'img/police2.jpg',
+            'img/police3.jpg',
+            'img/police4.jpg',
+        ];
+        const mainImage = document.getElementById('mainImage');
+        let currentIndex = 0;
+        function changeImage() {
+            mainImage.src = imageUrls[currentIndex];
+            currentIndex = (currentIndex + 1) % imageUrls.length;
+        }
+        changeImage();
+        setInterval(changeImage, 3000);
+    </script>
+</body>
+
+</html>
